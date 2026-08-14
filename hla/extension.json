@@ -1,0 +1,13 @@
+{
+  "name": "Socket Stream HLA",
+  "version": "0.1.1",
+  "apiVersion": "1.0.0",
+  "author": "Custom",
+  "description": "Streams decoded measurements to an external process over TCP for live graphical display.",
+  "extensions": {
+    "SocketStreamHLA": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.SocketStreamHLA"
+    }
+  }
+}
